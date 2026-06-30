@@ -1,7 +1,7 @@
 {
-  "name": "rise-motive-be",
+  "name": "Stock-management",
   "version": "1.0.0",
-  "description": "Rise Motive Backend API",
+  "description": "Stock Management Rise Motive API",
   "main": "dist/server.js",
   "scripts": {
     "force-redeploy": "echo 1",
